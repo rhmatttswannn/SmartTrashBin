@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Trash Bin - Dashboard Simulation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>SmartBin UI</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-map-location-dot"></i> Map View</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-truck"></i> Fleet Management</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="admin-profile">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Admin" class="avatar">
+                    <div class="admin-info">
+                        <span class="admin-name">Admin User</span>
+                        <span class="admin-role">System Operator</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-title">
+                    <h1>Dashboard Overview</h1>
+                    <p>Real-time monitoring of Smart Trash Bins</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" placeholder="Search bins, locations...">
+                    </div>
+                    <button class="icon-btn notification-btn">
+                        <i class="fa-solid fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Stats Overview -->
+            <div class="stats-grid">
+                <div class="stat-card glass-panel">
+                    <div class="stat-icon bg-blue">
+                        <i class="fa-solid fa-trash"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Total Bins</h3>
+                        <p class="stat-value">124</p>
+                    </div>
+                </div>
+                <div class="stat-card glass-panel">
+                    <div class="stat-icon bg-green">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Empty / Safe</h3>
+                        <p class="stat-value">82</p>
+                    </div>
+                </div>
+                <div class="stat-card glass-panel">
+                    <div class="stat-icon bg-yellow">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Almost Full</h3>
+                        <p class="stat-value">27</p>
+                    </div>
+                </div>
+                <div class="stat-card glass-panel alert">
+                    <div class="stat-icon bg-red">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Full (Action Needed)</h3>
+                        <p class="stat-value">15</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Grid -->
+            <div class="content-grid">
+                <!-- Map Section -->
+                <div class="map-section glass-panel">
+                    <div class="panel-header">
+                        <h2>Live Bin Locations</h2>
+                        <button class="btn-primary"><i class="fa-solid fa-route"></i> Optimize Route</button>
+                    </div>
+                    <div class="map-container" id="mapContainer">
+                        <!-- Simulated Map Markers will be injected here -->
+                    </div>
+                </div>
+
+                <!-- Bin Status List -->
+                <div class="list-section glass-panel">
+                    <div class="panel-header">
+                        <h2>Priority Collection</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="bin-list" id="binList">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
